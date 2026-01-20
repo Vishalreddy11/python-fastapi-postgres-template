@@ -18,11 +18,11 @@ class DBConfig:
     @staticmethod
     def from_env() -> "DBConfig":
         return DBConfig(
-            host=os.getenv("DB_HOST", "localhost"),
-            name=os.getenv("DB_NAME", "postgres"),
-            user=os.getenv("DB_USER", "postgres"),
-            password=os.getenv("DB_PASS", "postgres"),
-            port=int(os.getenv("DB_PORT", "5432")),
+            host=os.getenv("db_host", "localhost"),
+            name=os.getenv("db_name", "postgres"),
+            user=os.getenv("db_user", "postgres"),
+            password=os.getenv("db_pass", "postgres"),
+            port=int(os.getenv("db_port", "5432")),
         )
 
     def sqlalchemy_url(self) -> str:

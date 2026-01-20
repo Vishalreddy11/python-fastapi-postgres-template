@@ -89,11 +89,11 @@ Behavior:
 Provide database configuration using environment variables:
 
 ```
-DB_HOST=<db-host> \
-DB_NAME=<db-name> \
-DB_USER=<db-user> \
-DB_PASS=<db-password> \
-DB_PORT=5432 \
+db_host=<db-host> \
+db_name=<db-name> \
+db_user=<db-user> \
+db_pass=<db-password> \
+db_port=5432 \
 ```
 
 Behavior:
